@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gabinete de computadora - características y partes">
+    <title>Gabinete - Componentes de Computadora</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Gabinete de Computadora</h1>
+        <p>Carcasa y protección del sistema</p>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+     <li class="nav-item">
+          <a class="nav-link" href="GPU.html">GPU</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="fuente.html">Fuente</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="gabinete.html">Gabinete</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link" href="ram.html">Ram</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link" href="almacenamiento.html">Almacenamiento</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="placa.html">Placa</a> 
+        </li>
+      </ul>
+        <span class="navbar-text">
+        <li class="nav-item">
+          <a class="nav-link" href="formulario.html">Registro</a>
+    </div>
+  </div>
+</nav>
+
+    </header>
+
+
+    <div class="container">
+        <a href="index.html" class="back-button">← Volver al inicio</a>
+
+
+        <div class="component-page">
+            <h2>¿Qué es un Gabinete?</h2>
+           
+            <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=500&h=300&fit=crop" alt="Gabinete de computadora" class="component-image">
+           
+            <p>El <strong>gabinete</strong> o <strong>carcasa</strong> es la estructura externa que contiene y protege todos los componentes internos de una computadora. Actúa como el "esqueleto" del sistema, proporcionando soporte físico y organizando los diferentes elementos de hardware.</p>
+
+
+            <div class="section">
+                <h3>Características Principales</h3>
+                <ul class="caracteristicas-list">
+                    <li><strong>Material:</strong> Generalmente fabricado en acero, aluminio o plástico resistente</li>
+                    <li><strong>Protección:</strong> Protege los componentes del polvo, humedad y daños físicos</li>
+                    <li><strong>Organización:</strong> Compartimentos específicos para cada tipo de componente</li>
+                    <li><strong>Ventilación:</strong> Sistema de rejillas y espacios para circulación de aire</li>
+                    <li><strong>Accesibilidad:</strong> Paneles removibles para facilitar mantenimiento</li>
+                    <li><strong>Conectividad:</strong> Puertos frontales para fácil acceso (USB, audio)</li>
+                </ul>
+            </div>
+
+
+            <div class="section">
+                <h3>Partes del Gabinete</h3>
+               
+                <h4>Panel Frontal</h4>
+                <p>Contiene el botón de encendido, botón de reset, LED indicadores de estado, puertos USB frontales y conectores de audio (micrófono y auriculares).</p>
+               
+                <h4>Panel Lateral</h4>
+                <p>Paneles removibles (generalmente con tornillos) que permiten acceso al interior para instalación y mantenimiento de componentes.</p>
+               
+                <h4>Panel Posterior</h4>
+                <p>Área donde se ubican los conectores de la fuente de alimentación, puertos de la placa base y slots para tarjetas de expansión.</p>
+               
+                <h4>Compartimentos Internos</h4>
+                <ul class="caracteristicas-list">
+                    <li><strong>Bahías 5.25":</strong> Para unidades ópticas (CD/DVD/Blu-ray)</li>
+                    <li><strong>Bahías 3.5":</strong> Para discos duros tradicionales</li>
+                    <li><strong>Bahías 2.5":</strong> Para discos SSD y discos portátiles</li>
+                    <li><strong>Área principal:</strong> Espacio para placa base, tarjetas de expansión</li>
+                    <li><strong>Compartimento PSU:</strong> Espacio específico para la fuente de alimentación</li>
+                </ul>
+               
+                <h4>Sistema de Ventilación</h4>
+                <p>Incluye espacios para ventiladores de entrada y salida, rejillas de ventilación y canales de flujo de aire para mantener temperaturas adecuadas.</p>
+            </div>
+
+
+            <div class="section">
+                <h3>Tipos de Gabinetes</h3>
+                <ul class="caracteristicas-list">
+                    <li><strong>Mini-ITX:</strong> Compactos, para sistemas básicos</li>
+                    <li><strong>Micro-ATX:</strong> Tamaño mediano, equilibrio entre espacio y expandibilidad</li>
+                    <li><strong>ATX:</strong> Tamaño estándar, mayor espacio y opciones de expansión</li>
+                    <li><strong>Full Tower:</strong> Grandes, para sistemas de alto rendimiento</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <p> Katalina Beber - Trabajo html sobre Componentes de Computadora</p>
+    </footer>
+
+<!-- Botón flotante -->
+<div id="chat-toggle">💬</div>
+
+<!-- Ventana del chatbot -->
+<div class="chatbot-container hidden">
+  <div id="chat-box"></div>
+  <div class="chat-input">
+    <input type="text" id="user-input" placeholder="Escribí tu pregunta...">
+    <button onclick="enviarMensaje()">Enviar</button>
+  </div>
+</div>
+
+<script src="js/chatbot.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
